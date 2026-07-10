@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Karthikeyan | Portfolio</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    background:#f4f7fb;
+    color:#333;
+}
+
+/* Header */
+header{
+    background:#1f3c88;
+    color:white;
+    text-align:center;
+    padding:30px;
+}
+
+header h1{
+    font-size:40px;
+}
+
+header p{
+    margin-top:10px;
+}
+
+/* Navigation */
+nav{
+    background:#0d2c54;
+    position:sticky;
+    top:0;
+}
+
+nav ul{
+    display:flex;
+    justify-content:center;
+    list-style:none;
+}
+
+nav ul li{
+    margin:15px;
+}
+
+nav ul li a{
+    color:white;
+    text-decoration:none;
+    font-weight:bold;
+    transition:.3s;
+}
+
+nav ul li a:hover{
+    color:#ffd700;
+}
+
+/* Sections */
+section{
+    max-width:1000px;
+    margin:auto;
+    padding:50px 20px;
+}
+
+h2{
+    color:#1f3c88;
+    margin-bottom:20px;
+    border-bottom:3px solid #1f3c88;
+    display:inline-block;
+    padding-bottom:5px;
+}
+
+/* About */
+.about{
+    display:flex;
+    gap:30px;
+    align-items:center;
+    flex-wrap:wrap;
+}
+
+.about img{
+    width:220px;
+    height:220px;
+    border-radius:50%;
+    object-fit:cover;
+    border:5px solid #1f3c88;
+}
+
+.about p{
+    flex:1;
+    line-height:1.8;
+}
+
+/* Skills */
+.skills{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(150px,1fr));
+    gap:20px;
+}
+
+.skill{
+    background:white;
+    padding:20px;
+    text-align:center;
+    border-radius:10px;
+    box-shadow:0 4px 8px rgba(0,0,0,.1);
+    transition:.3s;
+}
+
+.skill:hover{
+    transform:translateY(-8px);
+    background:#1f3c88;
+    color:white;
+}
+
+/* Projects */
+.projects{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:25px;
+}
+
+.project{
+    background:white;
+    padding:20px;
+    border-radius:10px;
+    box-shadow:0 5px 10px rgba(0,0,0,.1);
+    transition:.3s;
+}
+
+.project:hover{
+    transform:scale(1.05);
+}
+
+.project h3{
+    color:#1f3c88;
+    margin-bottom:10px;
+}
+
+/* Contact */
+.contact{
+    background:white;
+    padding:30px;
+    border-radius:10px;
+    box-shadow:0 4px 8px rgba(0,0,0,.1);
+}
+
+.contact p{
+    margin:12px 0;
+}
+
+.contact a{
+    color:#1f3c88;
+    text-decoration:none;
+}
+
+/* Footer */
+footer{
+    background:#1f3c88;
+    color:white;
+    text-align:center;
+    padding:20px;
+}
+
+/* Responsive */
+@media(max-width:768px){
+
+.about{
+    flex-direction:column;
+    text-align:center;
+}
+
+header h1{
+    font-size:30px;
+}
+
+nav ul{
+    flex-wrap:wrap;
+}
+
+}
+</style>
+
+</head>
+<body>
+
+<header>
+<h1>P. Karthikeyan</h1>
+<p>B.Tech Information Technology Student</p>
+</header>
+
+<nav>
+<ul>
+<li><a href="#about">About</a></li>
+<li><a href="#skills">Skills</a></li>
+<li><a href="#projects">Projects</a></li>
+<li><a href="#contact">Contact</a></li>
+</ul>
+</nav>
+
+<section id="about">
+<h2>About Me</h2>
+
+<div class="about">
+
+<img src="https://via.placeholder.com/220" alt="Profile Photo">
+
+<p>
+Hello! I'm <strong>P. Karthikeyan</strong>, a B.Tech Information Technology student with an interest in Web Development, Artificial Intelligence, and Software Development. I enjoy learning new technologies and building innovative solutions to real-world problems.
+</p>
+
+</div>
+
+</section>
+
+<section id="skills">
+
+<h2>Skills</h2>
+
+<div class="skills">
+
+<div class="skill">HTML5</div>
+<div class="skill">CSS3</div>
+<div class="skill">Python</div>
+<div class="skill">Java</div>
+<div class="skill">C Programming</div>
+<div class="skill">SQL</div>
+
+</div>
+
+</section>
+
+<section id="projects">
+
+<h2>Projects</h2>
+
+<div class="projects">
+
+<div class="project">
+<h3>AI Healthcare Assistant</h3>
+<p>
+An AI-based healthcare assistant that provides symptom analysis and medical guidance.
+</p>
+</div>
+
+<div class="project">
+<h3>Crop Monitoring System</h3>
+<p>
+Smart farming solution using AI and sensors to monitor crop health and soil conditions.
+</p>
+</div>
+
+<div class="project">
+<h3>Portfolio Website</h3>
+<p>
+Responsive personal portfolio website designed using only HTML5 and CSS3.
+</p>
+</div>
+
+</div>
+
+</section>
+
+<section id="contact">
+
+<h2>Contact</h2>
+
+<div class="contact">
+
+<p><strong>Name:</strong> P. Karthikeyan</p>
+
+<p><strong>Email:</strong>
+<a href="mailto:yourmail@example.com">
+yourmail@example.com
+</a>
+</p>
+
+<p><strong>Phone:</strong> +91 XXXXXXXXXX</p>
+
+<p><strong>Location:</strong> Visakhapatnam, Andhra Pradesh</p>
+
+</div>
+
+</section>
+
+<footer>
+
+<p>© 2026 P. Karthikeyan | All Rights Reserved</p>
+
+</footer>
+
+</body>
+</html>
